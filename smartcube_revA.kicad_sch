@@ -1,0 +1,160 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1ea55099-b66d-41ed-87a4-05748b98709c")
+	(paper "A4")
+	(title_block
+		(title "Smart Cube")
+		(date "2026-03-14")
+		(rev "Rev 2.0")
+		(company "Capistor Technologies - FZCO ")
+		(comment 1 "Engineer: Shoaib Mustafa")
+		(comment 2 "www.capistor.com")
+	)
+	(lib_symbols)
+	(sheet
+		(at 156.21 36.83)
+		(size 20.32 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 241 160 1)
+		)
+		(uuid "4e11149d-9643-46be-bb4a-1ce7b86de283")
+		(property "Sheetname" "FLEX"
+			(at 156.21 36.1184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FLEX.kicad_sch"
+			(at 156.21 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 36.83)
+		(size 45.72 63.5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 241 160 1)
+		)
+		(uuid "ab1e513f-3ed9-4a85-ae64-9ff245f77572")
+		(property "Sheetname" "PCB_A"
+			(at 100.33 36.1184 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCB_A.kicad_sch"
+			(at 100.33 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 120.65)
+		(size 45.72 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 241 160 1)
+		)
+		(uuid "bd7dda25-f53b-4758-9f81-d6fd1cd5290e")
+		(property "Sheetname" "PCB_B"
+			(at 100.33 119.9384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCB_B.kicad_sch"
+			(at 100.33 169.4946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

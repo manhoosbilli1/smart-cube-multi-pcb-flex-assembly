@@ -1,0 +1,10 @@
+Designator,Quantity,Value,Footprint,MPN
+C1,1,10uF,Capacitor_SMD:C_0201_0603Metric,C16350
+C2,1,0.1uF,Capacitor_SMD:C_0201_0603Metric,C14663
+FPC2,1,FH64MA-7S-0.25SHW,fpc_0.5_7pin_smd:FFC-SMD_FH64MA-7S-0.25SHW,C424668
+Q20,1,TestPoint,WE TRANS:Test Point,TBD
+Q21,1,TestPoint,WE TRANS:Test Point,TBD
+Q22,1,TestPoint,WE TRANS:Test Point,TBD
+Q23,1,TestPoint,WE TRANS:Test Point,TBD
+Q25,1,TestPoint,WE TRANS:Test Point,TBD
+U1,1,2895,cell holder insertable:BAT-TH_KEYSTONNE-2895,C5495443

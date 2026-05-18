@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "74HC4051") (type "KiCad") (uri "C:/Users/capis/Desktop/server/smartcube_revA/smartcube_revA (1)/Library/shift_register/.kicad_sym") (options "") (descr ""))
+	(lib (name "ceramic_new") (type "KiCad") (uri "C:/Users/capis/Desktop/server/smartcube_revA/smartcube_revA (1)/Library/ceramic_antenna/ceramic_new.kicad_sym") (options "") (descr ""))
+	(lib (name "fpc_0.5_7pin_smd") (type "KiCad") (uri "C:/Users/capis/Desktop/server/smartcube_revA/smartcube_revA (1)/Library/fpc_con/.kicad_sym") (options "") (descr ""))
+	(lib (name "cell holder insertable") (type "KiCad") (uri "C:/Users/capis/Desktop/server/smartcube_revA/smartcube_revA (1)/Library/cell_holder/holder.kicad_sym") (options "") (descr ""))
+)

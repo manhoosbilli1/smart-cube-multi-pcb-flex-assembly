@@ -1,0 +1,7 @@
+(version 1)
+(rule Minimum_clearance_1
+	(constraint clearance (min 0.1mm))
+)
+(rule Copper_to_hole_clearance_1
+	(constraint hole_clearance (min 0.1mm))
+)

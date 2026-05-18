@@ -1,0 +1,204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ae2397c7-e859-4d27-a2e9-d08d4f7d0f1a")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 129.54 72.39)
+		(size 17.78 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "18aa8684-4146-4094-9e18-37400be91357")
+		(property "Sheetname" "TAB_G"
+			(at 129.54 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TAB_G.kicad_sch"
+			(at 129.54 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c/4e11149d-9643-46be-bb4a-1ce7b86de283"
+					(page "6")
+					(variant
+						(name "Seperate_board_design")
+					)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 109.22 72.39)
+		(size 17.78 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3000e091-15c9-4547-93a4-24d379878254")
+		(property "Sheetname" "TAB_Y"
+			(at 109.22 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TAB_Y.kicad_sch"
+			(at 109.22 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c/4e11149d-9643-46be-bb4a-1ce7b86de283"
+					(page "5")
+					(variant
+						(name "Seperate_board_design")
+					)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 168.91 72.39)
+		(size 15.24 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4be6af12-e02f-42c6-aa2d-15338a33b28a")
+		(property "Sheetname" "TAB_B"
+			(at 168.91 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TAB_B.kicad_sch"
+			(at 168.91 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c/4e11149d-9643-46be-bb4a-1ce7b86de283"
+					(page "8")
+					(variant
+						(name "Seperate_board_design")
+					)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 149.86 72.39)
+		(size 16.51 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7fd877c7-e0e7-426f-9590-ba8f9e4daee3")
+		(property "Sheetname" "TAB_R"
+			(at 149.86 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 149.86 94.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smartcube_revA"
+				(path "/1ea55099-b66d-41ed-87a4-05748b98709c/4e11149d-9643-46be-bb4a-1ce7b86de283"
+					(page "7")
+					(variant
+						(name "Seperate_board_design")
+					)
+				)
+			)
+		)
+	)
+)

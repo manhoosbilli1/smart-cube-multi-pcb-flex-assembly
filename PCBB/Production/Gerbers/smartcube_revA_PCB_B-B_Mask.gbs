@@ -1,0 +1,34 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.0*%
+%TF.CreationDate,2026-03-27T18:35:51+04:00*%
+%TF.ProjectId,smartcube_revA_PCB_B,736d6172-7463-4756-9265-5f726576415f,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.0) date 2026-03-27 18:35:51*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRotRect*
+0 Rectangle, with rotation*
+0 The origin of the aperture is its center*
+0 $1 length*
+0 $2 width*
+0 $3 Rotation angle, in degrees counterclockwise*
+0 Add horizontal line*
+21,1,$1,$2,0,0,$3*%
+G04 Aperture macros list end*
+%ADD10C,3.000000*%
+%ADD11RotRect,3.960000X3.960000X225.000000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,U1*%
+X103048044Y-50131956D03*
+X93714234Y-59465766D03*
+D11*
+X98381139Y-54798861D03*
+%TD*%
+M02*

@@ -1,0 +1,6 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Footprint","Datasheet","LCSC Part","#"
+"C1","1","10uF","","","","Capacitor_SMD:C_0201_0603Metric","","","1"
+"C2","1","0.1uF","","","","Capacitor_SMD:C_0201_0603Metric","","","2"
+"FPC2","1","FH64MA-7S-0.25SHW","","","","fpc_0.5_7pin_smd:FFC-SMD_FH64MA-7S-0.25SHW","https://lcsc.com/product-detail/FFC-FPC-Connectors_Hirose-HRS-FH64MA-7S-0-25SHW_C424668.html","C424668","3"
+"Q20,Q21,Q22,Q23,Q25","5","TestPoint","","","","WE TRANS:Test Point","","","4"
+"U1","1","2895","","","","cell holder insertable:BAT-TH_KEYSTONNE-2895","","C5495443","5"
