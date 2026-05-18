@@ -1,32 +1,81 @@
 # smartcube_revA
 
-Smart Cube - multi-PCB flex assembly (PCBA, PCBB, PCBC + FLEX + tabs Y/G/B)
+Smart Cube - multi-PCB flex assembly (nRF52832 BLE + BMI270 IMU + multi-input analog mux array)
 
 ## At a Glance
 
 - **Status**: In progress
-- **Board size**: (unknown)
+- **Board size**: 74.99 x 21.4 mm
 - **Layers**: 6
-- **Components**: ?
+- **Components**: 39
 - **Key ICs**:
   - U1: 2895
   - U4: nRF52832-QFxx
   - U5: BMI270
   - U6-U8: 74HC4051LQ/TR
 
-## Renders
+## Schematic
+
+![Schematic](reports/schematic-page1.png)
+
+![Schematic](reports/schematic-page2.png)
+
+![Schematic](reports/schematic-page3.png)
+
+![Schematic](reports/schematic-page4.png)
+
+Full PDF: [reports/schematic.pdf](reports/schematic.pdf)
+
+## Component Roles
+
+- **nRF52832-QFxx** (U4) - main MCU; Nordic ARM Cortex-M4F with BLE 5.0 radio
+- **BMI270** (U5) - Bosch 6-axis IMU (accelerometer + gyroscope); detects orientation / gestures on the cube
+- **74HC4051LQ/TR** x3 (U6-U8) - 8-channel analog multiplexers; expand the nRF52's limited ADC channels to read many capacitive / pressure sensors across the cube faces
+- **2450AT18A100E** (AE2) - 2.45 GHz ceramic chip antenna for BLE
+- **CX2016DB32000D0FLJCC** (Y1) - 32 MHz crystal for the nRF52832 high-frequency reference
+- **Q13FC1350000400** (X1) - 32.768 kHz crystal for the low-power RTC / sleep clock
+- **FH64MA-7S-0.25SHW** x2 (FPC1, FPC2) - 0.25 mm-pitch flat-flex connectors for the FLEX board and tab boards
+
+> Multi-board flex assembly: main PCB (PCBA) plus sub-boards (PCBB, PCBC) plus a flexible interconnect (FLEX) plus three colored tab boards (TAB_Y, TAB_G, TAB_B). Designed for a 3D cube with sensors on every face.
+
+## PCB
 
 ![3D top](reports/board-3d.png)
 
 ![3D bottom](reports/board-3d-back.png)
 
-**PCB top**
+**Top copper**
 
 ![PCB top](reports/pcb-top.svg)
 
-**PCB bottom**
+**Bottom copper**
 
 ![PCB bottom](reports/pcb-bottom.svg)
+
+## Bill of Materials
+
+| Refs | Value | Footprint | Qty | MPN | LCSC |
+|------|-------|-----------|----:|-----|------|
+| AE2 | 2450AT18A100E | ceramic_new:ANT-SMD_L3.2-W1.6 | 1 |  |  |
+| C1 | 10uF | Capacitor_SMD:C_0201_0603Metric | 1 |  |  |
+| C2-C5,C13-C15 | 0.1uF | Capacitor_SMD:C_0201_0603Metric | 7 |  |  |
+| C6 | 1uF | Capacitor_SMD:C_0201_0603Metric | 1 |  |  |
+| C9,C10 | 8pF | Capacitor_SMD:C_0201_0603Metric | 2 |  |  |
+| C11,C12,C16 | 12pF | Capacitor_SMD:C_0201_0603Metric | 3 |  | [C1547](https://www.lcsc.com/product-detail/_C1547.html) |
+| FPC1,FPC2 | FH64MA-7S-0.25SHW | fpc_0.5_7pin_smd:FFC-SMD_FH64MA-7S-0.25SHW | 2 |  |  |
+| J2 | Conn_01x06 | Library:swdio | 1 |  |  |
+| J4-J11 | Conn_01x05_Pin | Library:smartcube_edge_5pin_smd | 8 |  |  |
+| Q20-Q23,Q25 | TestPoint | WE TRANS:Test Point | 5 |  |  |
+| Q27,Q28 | TestPoint | TestPoint:TestPoint_Pad_D1.0mm | 2 |  |  |
+| R1,R2 | 4.7k | Resistor_SMD:R_0201_0603Metric | 2 |  |  |
+| U1 | 2895 | cell holder insertable:BAT-TH_KEYSTONNE-2895 | 1 |  |  |
+| U4 | nRF52832-QFxx | Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.6x4.6mm | 1 |  |  |
+| U5 | BMI270 | WE TRANS:BMI270 | 1 |  |  |
+| U6-U8 | 74HC4051LQ/TR | 74HC4051:QFN-16_L3.0-W3.0-P0.50-TL-EP | 3 |  |  |
+| X1 | Q13FC1350000400 | PCM_JLCPCB:FC-135R_L3.2-W1.5 | 1 |  | [C32346](https://www.lcsc.com/product-detail/_C32346.html) |
+| Y1 | CX2016DB32000D0FLJCC | WE TRANS:OSC_CX2016DB32000D0FLJCC | 1 |  | [C5383165](https://www.lcsc.com/product-detail/_C5383165.html) |
+
+_15 of 18 line items don't have an LCSC code in the schematic - search [LCSC](https://www.lcsc.com/) or [JLC parts search](https://jlcsearch.tscircuit.com/) by MPN or footprint when sourcing._
 
 ## Files
 
@@ -37,10 +86,6 @@ Smart Cube - multi-PCB flex assembly (PCBA, PCBB, PCBC + FLEX + tabs Y/G/B)
 - `reports/bom.csv` - bill of materials
 - `reports/pcb-top.svg`, `reports/pcb-bottom.svg` - copper artwork
 - `reports/board-stats.json` - KiCad-generated board statistics
-
-## Notes
-
-Multi-board product by Shoaib Mustafa. Cover sheet is hierarchical - sub-boards in PCBA/PCBB/PCBC subfolders. Push top-level project as monorepo.
 
 ---
 
